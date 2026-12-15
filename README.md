@@ -97,7 +97,7 @@ All topics together: `github://p1ngb4ck/esphome@dev`.
 or SPICE; the device shows it through `remote_desktop` (esphome-remote-desktop) - keyboard, mouse and touch work as
 on a desktop. The heavy part (rendering the web) stays on the server, the device stays responsive.
 
-Base: ESPHome `dev` at `a5a75738ad`.
+Base: ESPHome `dev` at `994a87176f`.
 
 ## Examples
 
@@ -142,7 +142,7 @@ and a VNC server).
 
 ## Branches
 
-One branch per change; `main` contains every branch. Base: ESPHome `dev` at `a5a75738ad`.
+One branch per change; `main` contains every branch. Base: ESPHome `dev` at `994a87176f`.
 
 - `pr/browser`: `browser`: a browser served over VNC / SPICE, opened through remote_desktop (`browser.open` /
   `close` / `is_open`); needs `pr/remote-desktop`
